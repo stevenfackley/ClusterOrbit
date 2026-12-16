@@ -86,7 +86,6 @@ Key env vars: `CLUSTERORBIT_GATEWAY_ADDR`, `_MODE` (`sample`|`kube`), `_TOKEN` /
 - Topology is a widget `Stack`, not a retained-scene engine; lane layout only (no force-based layout)
 - Two-person approval flow exists on the gateway (park → distinct-identity approve → execute), but pending requests are in-memory only (dropped on restart). The app reports a parked mutation ("Awaiting second-operator approval") but has no UI for listing/approving them yet
 - Gateway tokens are stored in plaintext in sqflite (Android auto backup disabled); Direct mode has no creation UI; the gateway client can't use a custom CA or client cert
-- `README.md` is stale; treat code and tests as authoritative
 
 ## Key docs
 
