@@ -1,3 +1,3 @@
 # API Package
 
-REST and streaming endpoint handlers will live here.
+Empty placeholder. The HTTP handlers live in `app/gateway/internal/api/`.

@@ -1,17 +1,12 @@
 # ClusterOrbit Mobile
 
-This directory contains the Flutter-first mobile client for ClusterOrbit.
+This directory contains the Flutter client for ClusterOrbit. See the repo [README](../../README.md) for what ships and [CLAUDE.md](../../CLAUDE.md) for the layer map.
 
-## Current Scope
+## Run
 
-- starter app shell
-- responsive phone and tablet layout
-- initial visual tokens for the ClusterOrbit theme
-- placeholder feature screens for the major navigation areas
-
-## Planned Next Steps
-
-- add state and connection abstractions
-- implement topology canvas
-- wire up SQLite caching
-- add resource and mutation flows
+```bash
+cp .env.example .env
+flutter pub get
+flutter run
+flutter test
+```

@@ -38,6 +38,6 @@ self-hosted runner — see `app/mobile/ios/README.md`.
 
 Both Flutter and Go builds run locally and in CI. See `.github/workflows/`:
 
-- `ci.yml` — mobile (format → analyze → test --coverage) + gateway (mod tidy → gofmt → vet → test -cover)
-- `ios-release.yml` — IPA build + TestFlight upload on the self-hosted Mac runner
+- `ci.yml` — mobile (format → analyze → test --coverage), android (debug APK build), gateway (reusable `stevenfackley/gh-actions` `ci-go.yml@v1`)
+- `ios-release.yml` / `macos-release.yml` — IPA / macOS build + TestFlight upload on the self-hosted Mac runner
 - `docs-check.yml` — markdownlint
