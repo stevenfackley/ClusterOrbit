@@ -16,9 +16,9 @@ Most existing Kubernetes tools are desktop-first, list-heavy, or weak at showing
 - Alerts tab with detail sheet; resources tab with tabbed nodes/workloads/services and a name/namespace filter bar; changes tab showing drift + unschedulable nodes.
 - Swipe-to-refresh on every data screen; last-refreshed indicator + manual refresh in the app bar; auto-refresh on a 30s timer.
 - Long-press an entity title in the detail panel to copy its namespace/name to the clipboard.
-- First-run onboarding (sample, gateway, or direct/kubeconfig). Gateway form has connection test before save.
+- First-run onboarding (sample or gateway; Direct mode has no creation UI). Gateway form has connection test before save.
 - Saved connection store (sqflite) with switch-active, delete, and most-recently-touched ordering. Last connection cannot be deleted (guards against no-connection state).
-- Workload scale mutation (sample + direct + gateway backed).
+- Mutations: direct connections scale, restart and cordon/uncordon; gateway connections also drain (async job); sample connections are read-only.
 - Two connection modes:
   - **Direct** — kubeconfig parsed on-device; snapshot fetched straight from the API server.
   - **Gateway** — HTTP-backed; a missing or invalid URL is an error (no sample fallback).
